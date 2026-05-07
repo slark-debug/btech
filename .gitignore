@@ -1,0 +1,11 @@
+human/
+instance/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.log
+.vscode/
+.idea/
+*.h5

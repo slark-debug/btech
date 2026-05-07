@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>HAR</title>
+
+<!-- Font -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Varela+Round&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Varela+Round&display=swap"
+    rel="stylesheet">
+
+<!-- Css Files -->
+
+<style type="text/css">
+
+
+
+*{
+ margin: 0px;
+ padding: 0px;
+}
+body{
+ font-family: arial;
+ 
+}
+.main{
+
+ margin: 2%;
+}
+
+.card{
+     width: 25%;
+     display: inline-block;
+     box-shadow: 2px 2px 20px black;
+     border-radius: 5px; 
+    margin-left:100px;
+    margin-top: 100px
+
+    }
+
+.image img{
+  width: 100%;
+  border-top-right-radius: 5px;
+  border-top-left-radius: 5px;
+  }
+
+.title{
+ 
+  text-align: center;
+  padding: 10px;
+  
+ }
+
+h1{
+  font-size: 20px;
+ }
+
+.des{
+  padding: 3px;
+ 
+ 
+  padding-top: 10px;
+        border-bottom-right-radius: 5px;
+  border-bottom-left-radius: 5px;
+  
+}
+button{
+  margin-top: 40px;
+  margin-bottom: 10px;
+  background-color: white;
+  border: 1px solid black;
+  border-radius: 5px;
+  padding:10px;
+}
+button:hover{
+  background-color: black;
+  color: white;
+  transition: .5s;
+  cursor: pointer;
+}
+h1,p{
+  color: white;
+}
+p
+{
+font-size: 17px;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+nav ul li{
+            display: inline-block;
+            margin-top: 5px;
+            
+        }
+        nav ul li a
+        {
+            text-decoration: none;
+            color: black;
+        }
+</style>
+</head>
+<body>
+  <nav style="background-color: #FBAE12; height: 80px; font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">
+    <ul>
+        <li><a href="/" style="margin-left: 900px;"><h1 style="color: black;">Human Activity Recognition</h1></a> </li>
+        <li><a href="/"><h3 style="margin-left: 30px;">Home</h3></a> </li>
+        <li><a href="/About"><h3 style="margin-left: 30px;">About</h3></a> </li>
+        <li><a href="/Model"><h3 style="margin-left: 30px;">Model</h3></a> </li>
+        <li><a href="/contact"><h3 style="margin-left: 30px;">Contact</h3></a> </li>
+       
+    </ul>
+</nav>
+    
+ <!--cards -->
+
+<div class="card">
+
+<div class="image">
+   <img src="/static/vgg166.jpg" height="230px">
+</div>
+<div class="title" style="background-color:  #FBAE12;;">
+ <h1 style="color: black;">
+  VGG16 Model</h1>
+</div>
+<div class="des" style="background-color:  #FBAE12;color: black;">
+ <p style="color: black;">VGG16 is object detection and classification algorithm which is able to classify 1000 images of 1000 different categories with 92.7% accuracy. It is one of the popular algorithms for image classification and is easy to use with transfer learning.A convolutional neural network is also known as a ConvNet, which is a kind of artificial neural network. A convolutional neural network has an input layer, an output layer, and various hidden layers. VGG16 is a type of CNN (Convolutional Neural Network) that is considered to be one of the best computer vision models to date. </p>
+<!-- <button>Read More...</button> -->
+</div>
+</div>
+<!--cards -->
+
+
+<div class="card">
+
+<div class="image" style="background-color: white;">
+   <img src="/static/resnet_upscaled.png" height="270px">
+</div>
+<div class="title" style="background-color:  #FBAE12;">
+ <h1 style="color: black;">
+  ResNet Model</h1>
+</div>
+<div class="des" style="background-color: #FBAE12; color: black;">
+ <p style="color: black;">ResNet intro-duced residual connections between layers, which helps reduce loss, preserve knowledge gain, and boosts performance during the training phase. ResNet50 is a powerful image classification model that can be trained on large datasets and achieve state-of-the-art results. One of its key innovations is the use of residual connections, which allow the network to learn a set of residual functions that map the input to the desired output.</p>
+<!-- <button>Read More...</button> -->
+</div>
+</div>
+<!--cards -->
+
+
+
+
+
+<!-- <div class="card">
+
+<div class="image">
+  <img src="static/images/blog/xg.png">
+</div>
+<div class="title">
+<h1>
+ XGBoost </h1>
+</div>
+<div class="des">
+<p>XGBoost, or Extreme Gradient Boosting, is a powerful and efficient ensemble learning algorithm that belongs to the gradient boosting family. Primarily used for classification and regression tasks, XGBoost builds a series of decision trees sequentially, with each subsequent tree correcting the errors of the previous ones. </p>
+<button>Read More...</button> 
+</div>
+</div> -->
+<!--cards -->
+
+
+
+<!-- 
+
+<div class="card">
+
+  <div class="image">
+     <img src="static/images/blog/logis.png">
+  </div>
+  <div class="title" style="background-color: green;">
+   <h1>
+    Logistic Regression</h1>
+  </div>
+  <div class="des" style="background-color: green;">
+   <p>Logistic Regression is a statistical and machine learning algorithm primarily used for binary classification tasks. It is employed for predicting the probability of an instance belonging to a particular class rather than performing traditional regression. </p>
+<button>Read More...</button> 
+  </div>
+  </div> -->
+  <!--cards -->
+
+
+<!-- <div class="card">
+
+<div class="image">
+   <img src="static/images/blog/knn.png">
+</div>
+<div class="title">
+ <h1>
+  KNeighbors Classifier</h1>
+</div>
+<div class="des">
+ <p>The k-Nearest Neighbors (KNN) classifier is a simple and intuitive machine learning algorithm used for both classification and regression tasks. It operates by assigning a data point's class label based on the majority class of its k nearest neighbors in the feature space. </p>
+<button>Read More...</button> 
+</div>
+</div> -->
+<!--cards -->
+<!---
+<div class="card">
+
+<div class="image">
+   <img src="static/images/blog/log.png">
+</div>
+<div class="title">
+ <h1>
+  Logistic Regression</h1>
+</div>
+<div class="des">
+ <p>Logistic Regression is a statistical and machine learning algorithm primarily used for binary classification tasks. It is employed for predicting the probability of an instance belonging to a particular class rather than performing traditional regression. </p>
+<button>Read More...</button> 
+</div>
+</div>
+cards -->
+
+<div class="card">
+
+  <div class="image" style="background-color: white;">
+     <img src="/static/imagenet_out.png" height="255px">
+  </div>
+  <div class="title" style="background-color: #FBAE12;">
+   <h1 style="color: black;">
+    ImageNet Model</h1>
+  </div>
+  <div class="des" style="background-color: #FBAE12;color: black;">
+   <p style="color: black;">ImageNet is an image database organized according to the WordNet hierarchy (currently only the nouns), in which each node of the hierarchy is depicted by hundreds and thousands of images.ImageNet has provided solid foundation for benchmarking advancements in computer vision research, and particularly for image classification.The impact ImageNet has had on computer vision research is driven by the dataset's size and semantic diversity.
+
+   </p>
+  <!-- <button>Read More...</button> -->
+  </div>
+  </div>
+  <!--cards -->
+
+<!-- <div class="card">
+
+<div class="image">
+   <img src="static/images/blog/ada.png">
+</div>
+<div class="title">
+ <h1>
+  Ada Boost</h1>
+</div>
+<div class="des">
+ <p>Adaptive Boosting  is an ensemble learning algorithm used for classification tasks. It works by combining the predictions of multiple weak learners, typically decision trees with limited depth, to create a strong classifier. </p>
+<button>Read More...</button> 
+
+</div>
+</div> -->
+<!--cards -->
+
+
+<!-- <div class="card" style="margin-top: 50px;">
+
+  <div class="image">
+     <img src="static/images/blog/gauu.png">
+  </div>
+  <div class="title">
+   <h1>
+    GaussianNB</h1>
+  </div>
+  <div class="des">
+   <p>Gaussian Naive Bayes (GaussianNB) is a probabilistic machine learning algorithm commonly used for classification tasks. It is based on Bayes' theorem and assumes that features are conditionally independent given the class labels.</p>
+   <button>Read More...</button> 
+  </div>
+  </div> -->
+  <!--cards -->
+
+<!-- <div class="card">
+
+<div class="image">
+   <img src="https://cdn.pixabay.com/photo/2015/11/07/11/41/lake-1031405_1280.jpg">
+</div>
+<div class="title">
+ <h1>
+  Gradient Boosting</h1>
+</div>
+<div class="des">
+ <p>The Gradient Boosting Classifier is an ensemble learning method that builds a series of decision trees sequentially to enhance predictive accuracy for classification tasks. It iteratively corrects the errors of the previous trees by emphasizing misclassified instances, adjusting their weights in subsequent iterations.</p>
+ <button>Read More...</button> 
+</div>
+</div> -->
+</div>
+</body>
+</html>

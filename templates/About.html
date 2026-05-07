@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<!-- Coding By CodingNepal - codingnepalweb.com -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+ <title> An About Us Page | CoderGirl </title>
+  <!---Custom Css File!--->
+  <link rel="stylesheet" href="style.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+.about-us{
+  height: 100vh;
+  width: 100%;
+  padding: 90px 0;
+ 
+}
+.pic{
+    margin-top: 50px;
+  height: auto;
+  width:  432px;
+}
+.about{
+  width: 1130px;
+  max-width: 85%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.text{
+  width: 540px;
+}
+.text h2{
+  font-size: 90px;
+  font-weight: 600;
+  margin-bottom: 10px;
+
+}
+.text h5{
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+span{
+  color: #4070f4;
+}
+.text p{
+  font-size: 18px;
+  line-height: 25px;
+  letter-spacing: 1px;
+}
+.data{
+  margin-top: 30px;
+}
+.hire{
+  font-size: 18px;
+  background: #4070f4;
+  color: #fff;
+  text-decoration: none;
+  border: none;
+  padding: 8px 25px;
+  border-radius: 6px;
+  transition: 0.5s;
+}
+.hire:hover{
+  background: #000;
+  border: 1px solid #4070f4;
+}
+nav ul li{
+            display: inline-block;
+            margin-top: 5px;
+            
+        }
+        nav ul li a
+        {
+            text-decoration: none;
+            color: black;
+        }
+  </style>
+</head>
+<body>
+
+    <nav style="background-color: #FBAE12; height: 80px; font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">
+        <ul>
+            <li><a href="/" style="margin-left: 900px;"><h1>Human Activity Recognition</h1></a> </li>
+            <li><a href="/"><h3 style="margin-left: 30px;">Home</h3></a> </li>
+            <li><a href="/About"><h3 style="margin-left: 30px;">About</h3></a> </li>
+            <li><a href="/Model"><h3 style="margin-left: 30px;">Model</h3></a> </li>
+            <li><a href="/contact"><h3 style="margin-left: 30px;">Contact</h3></a> </li>
+            
+        </ul>
+    </nav>
+    
+  <section class="about-us">
+    <div class="about">
+        <div class="pic">
+      <img src="https://www.ai-tech.systems/wp-content/uploads/2021/01/Human-Activity-Recognition-App-using-deepC-and-cAInvas.png" height="350px" width="250px" class="pic"></div>
+      <div class="text">
+        <h2>About Us</h2>
+        
+          <p style="justify-content: center;">Human activity recognition plays
+            a significant role in human-to-human
+            interaction and interpersonal relations. 
+            Because it provides information about the 
+            identity of a person, their personality,
+             and psychological state, it is difficult
+              to extract.Human activity recognition, or HAR, is a challenging 
+              time series classification task.
+              It involves predicting the movement
+              of a person based on sensor data and 
+              traditionally involves deep domain expertise
+               and methods from signal processing to 
+               correctly engineer features from the raw
+                data in order to fit a machine learning model.</p>
+        <div class="data">
+        <!-- <a href="#" class="hire">Hire Me</a> -->
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
